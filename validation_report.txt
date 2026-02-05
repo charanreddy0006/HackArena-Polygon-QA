@@ -1,0 +1,8 @@
+GEOMETRY QUALITY CHECK REPORT
+--------------------------------
+File Name       : Good Shape.wkt
+Geometry Type   : Polygon
+Check Performed : Polygon Closure
+Status          : VALID
+Reason          : Polygon is properly closed
+--------------------------------
